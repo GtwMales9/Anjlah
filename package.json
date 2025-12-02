@@ -1,0 +1,40 @@
+{
+  "name": "tayo-premium-ddos-framework",
+  "version": "2.2.2",
+  "description": "Premium DDoS Framework dengan UI modern dan fitur lengkap",
+  "main": "tayo.js",
+  "scripts": {
+    "start": "node tayo.js",
+    "install-deps": "npm install",
+    "dev": "node tayo.js"
+  },
+  "keywords": [
+    "ddos",
+    "pentesting",
+    "security",
+    "network",
+    "tools"
+  ],
+  "author": "Tayo x Irfa X Shedow",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "readline": "^1.3.0",
+    "figlet": "^1.6.0",
+    "gradient-string": "^2.0.2",
+    "cli-spinner": "^0.2.10",
+    "cli-table3": "^0.6.3",
+    "open": "^8.4.2",
+    "node-fetch": "^3.3.2",
+    "@whoisjson/whoisjson": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irfa12345678/tayo"
+  },
+  "homepage": "https://github.com/irfa12345678/tayo#readme"
+}
